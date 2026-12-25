@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genie Unisex Salon (जीनी यूनिसेक्स सैलून) | Luxury Beauty & Grooming, Lucknow</title>
+  <meta name="description" content="Genie Unisex Salon (Genie Wellness Centre) in Vipul Khand 4, Gomti Nagar, Lucknow. Luxury hair styling, bridal & party makeup, facials, spa rituals, and instant WhatsApp booking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="Genie Unisex Salon Home">
+        <span class="brand-lotus" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21c-4.5-2.5-7-6.2-7-10 2.5 0 4.8 1.2 6.2 3.2C11.8 10 12 6.5 12 3c0 3.5.2 7 .8 11.2C14.2 12.2 16.5 11 19 11c0 3.8-2.5 7.5-7 10z"/>
+            <path d="M12 21c-3-1-6-1.5-8.5-1 1-2.5 2.5-4.3 4.5-5.3"/>
+            <path d="M12 21c3-1 6-1.5 8.5-1-1-2.5-2.5-4.3-4.5-5.3"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">GENIE</span>
+          <span class="brand-sub">Unisex Salon • जीनी सैलून</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li class="nav-dropdown" id="servicesDropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false">
+              Services
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#services" data-service-select="Facial & Skin Care">Facial &amp; Skin Care</a>
+              <a href="#services" data-service-select="Hair Styling & Cuts">Hair Styling &amp; Cuts</a>
+              <a href="#services" data-service-select="Bridal & Party Makeup">Bridal &amp; Party Makeup</a>
+              <a href="#services" data-service-select="Manicure & Pedicure">Manicure &amp; Pedicure</a>
+              <a href="#services" data-service-select="Spa & Wellness Rituals">Spa &amp; Wellness Rituals</a>
+              <a href="#services" data-service-select="Cosmetology & Grooming">Cosmetology &amp; Grooming</a>
+            </div>
+          </li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contacts" class="nav-book-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Book an Appointment
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="home">
+    <img src="assets/hero-banner.jpg" alt="Luxury beauty look at Genie Unisex Salon Lucknow" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="hero-gold-arc" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div>
+        <div class="hero-eyebrow">Premium Unisex Salon • Gomti Nagar, Lucknow</div>
+        <h1 class="hero-title">
+          Luxury Beauty,
+          <em>Elevated.</em>
+        </h1>
+        <p class="hero-desc">
+          Welcome to <strong>Genie Unisex Salon (जीनी यूनिसेक्स सैलून)</strong> — a sanctuary near SRS Mall, Vipul Khand 4 where expert hair artistry, bridal makeovers, skin rituals, and men's grooming meet effortless hospitality.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#contacts" class="btn-gold">
+            Book an Appointment
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button type="button" class="btn-outline-light" id="heroWhatsappBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.65 15l-1.38 5 5.14-1.35A10 10 0 1 0 12.03 2zm5.82 14.13c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            WhatsApp Instant Book
+          </button>
+        </div>
+
+        <div class="hero-badges">
+          <span class="hero-badge-item"><span class="hero-badge-dot"></span> Open Daily: 10 AM – 10 PM</span>
+          <span class="hero-badge-item"><span class="hero-badge-dot"></span> 4.9★ Local &amp; Google Rating</span>
+          <span class="hero-badge-item"><span class="hero-badge-dot"></span> Men &amp; Women</span>
+        </div>
+      </div>
+
+      <div class="hero-plaque-wrap">
+        <div class="hero-plaque">
+          <div class="hero-plaque-brand">GENIE</div>
+          <div class="hero-plaque-hindi">जीनी यूनिसेक्स सैलून • Wellness Centre</div>
+          <div class="hero-plaque-meta">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            5/3 Vipul Khand 4, Gomti Nagar
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES SECTION ==================== -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">Our Services</div>
+        <h2 class="section-title">Comprehensive Beauty Care</h2>
+        <p class="section-subtitle">A full range of unisex grooming, hair, bridal makeup, and wellness rituals crafted for your confidence.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1: Facial Care -->
+        <article class="service-card" data-service="Facial & Skin Care">
+          <div class="service-img-wrap">
+            <img src="assets/svc-facial.jpg" alt="Facial & Skin Care at Genie Unisex Salon" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c2.5 2.5 4 5.2 4 8a4 4 0 1 1-8 0c0-2.8 1.5-5.5 4-8z"/><path d="M6 19c2-1.5 4-2 6-2s4 .5 6 2"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Facial Care</h3>
+            <p class="service-desc">Cleanups, glow facials, de-tan &amp; rejuvenating skin treatments for radiant, healthy skin.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Facial Care">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Hair Styling -->
+        <article class="service-card" data-service="Hair Styling & Cuts">
+          <div class="service-img-wrap">
+            <img src="assets/svc-hair.jpg" alt="Unisex Hair Styling & Coloring" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Hair Styling</h3>
+            <p class="service-desc">Unisex cuts, global hair color, highlights, smoothening &amp; keratin spa for every occasion.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Hair Styling">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Makeup -->
+        <article class="service-card" data-service="Bridal & Party Makeup">
+          <div class="service-img-wrap">
+            <img src="assets/svc-makeup.jpg" alt="Bridal & Party Makeup Artistry" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l2.2 4.8L19 9l-4.8 2.2L12 16l-2.2-4.8L5 9l4.8-2.2L12 2z"/><path d="M5 19l1.2 2.8L9 23"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Makeup</h3>
+            <p class="service-desc">HD &amp; airbrush bridal makeup, engagement looks &amp; effortless party glam by pro artists.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Makeup">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Manicure & Pedicure -->
+        <article class="service-card" data-service="Manicure & Pedicure">
+          <div class="service-img-wrap">
+            <img src="assets/svc-manicure.jpg" alt="Luxury Manicure & Pedicure" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 11V7a2 2 0 1 1 4 0v4M11 10V5a2 2 0 1 1 4 0v5M15 11V8a2 2 0 1 1 4 0v7a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-3a2 2 0 1 1 4 0"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Manicure</h3>
+            <p class="service-desc">Hygienic spa manicures, luxury pedicures, gel polish &amp; long-lasting nail care rituals.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Manicure">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Spa Rituals -->
+        <article class="service-card" data-service="Spa & Wellness Rituals">
+          <div class="service-img-wrap">
+            <img src="assets/svc-spa.jpg" alt="Relaxing Spa & Wellness Rituals" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20c4.5-2 7-5.5 7-9.5-2.5 0-4.8 1-6.2 2.8-.2-3-.8-6-1.8-8.3-1 2.3-1.6 5.3-1.8 8.3C7.8 11.5 5.5 10.5 3 10.5c0 4 2.5 7.5 7 9.5z"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Spa Rituals</h3>
+            <p class="service-desc">Restorative body &amp; wellness therapies at Genie Wellness Centre for deep calm and glow.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Spa Rituals">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Cosmetology & Grooming -->
+        <article class="service-card" data-service="Cosmetology & Grooming">
+          <div class="service-img-wrap">
+            <img src="assets/svc-cosmetology.jpg" alt="Cosmetology & Unisex Grooming" loading="lazy" />
+          </div>
+          <div class="service-icon-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Cosmetology</h3>
+            <p class="service-desc">Skin rejuvenation, precision threading, gentle waxing &amp; tailored men's beard grooming.</p>
+            <button type="button" class="service-arrow-btn" aria-label="Explore Cosmetology">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT US & TRUST BAR ==================== -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-photo-frame">
+        <img src="assets/about-interior.jpg" alt="Inside Genie Unisex Salon, Vipul Khand 4, Gomti Nagar" loading="lazy" />
+        <div class="about-photo-badge">
+          Near SRS Mall • Vipul Khand 4, Gomti Nagar
+        </div>
+      </div>
+
+      <div>
+        <div class="eyebrow eyebrow--left">About Us</div>
+        <h2 class="section-title">The Philosophy of GENIE</h2>
+        <p class="about-lead">
+          <strong>Genie Unisex Salon</strong> (also cherished as <em>Genie Wellness Centre</em>) brings modern beauty expertise, hygienic care, and pocket-friendly luxury together in the heart of Gomti Nagar, Lucknow. Whether you visit for an everyday refresh or a bridal transformation, our goal is effortless confidence.
+        </p>
+
+        <div class="about-features">
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M2 9h20"/></svg>
+            </span>
+            <div>
+              <h3>Premium Service</h3>
+              <p>High hygiene standards, attention to detail, and warm hospitality every visit.</p>
+            </div>
+          </div>
+
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <h3>Expert Masters</h3>
+              <p>Skilled, polite hair stylists, makeup artists, and skincare specialists.</p>
+            </div>
+          </div>
+
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+            </span>
+            <div>
+              <h3>Personalization</h3>
+              <p>Tailored hair, skin, and grooming solutions for both men and women.</p>
+            </div>
+          </div>
+
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20c4.5-2 7-5.5 7-9.5-2.5 0-4.8 1-6.2 2.8-.2-3-.8-6-1.8-8.3-1 2.3-1.6 5.3-1.8 8.3C7.8 11.5 5.5 10.5 3 10.5c0 4 2.5 7.5 7 9.5z"/></svg>
+            </span>
+            <div>
+              <h3>Luxury Care</h3>
+              <p>Extended hours up to 10 PM so you can relax and glow on your schedule.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dark Plum 4-Pillar Strip -->
+    <div class="pillars-bar">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </span>
+          <div>
+            <h4>Certified Specialists</h4>
+            <p>Trained unisex hair &amp; skin experts</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6v4l2 2v12H7V9l2-2V3z"/><path d="M7 13h10"/></svg>
+          </span>
+          <div>
+            <h4>Premium Cosmetics</h4>
+            <p>Authentic salon-grade beauty brands</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M9 12h.01"/></svg>
+          </span>
+          <div>
+            <h4>Hygienic &amp; Private</h4>
+            <p>Sanitized stations &amp; calm suites</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <div>
+            <h4>Personalized Care</h4>
+            <p>Custom bridal &amp; grooming packages</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY CAROUSEL ==================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">Our Gallery</div>
+        <h2 class="section-title">A Glimpse Inside</h2>
+        <p class="section-subtitle">A serene, hygienic unisex sanctuary designed for effortless beauty and relaxation in Gomti Nagar.</p>
+      </div>
+
+      <div class="gallery-carousel-wrap">
+        <button type="button" class="carousel-btn" id="galleryPrev" aria-label="Previous gallery image">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+
+        <div class="gallery-viewport">
+          <div class="gallery-track" id="galleryTrack">
+            <div class="gallery-item">
+              <img src="assets/gallery-1.jpg" alt="Hair styling mirrors and chairs" loading="lazy" />
+              <div class="gallery-caption">Signature Styling Stations</div>
+            </div>
+            <div class="gallery-item">
+              <img src="assets/gallery-2.jpg" alt="Private spa and facial suite" loading="lazy" />
+              <div class="gallery-caption">Private Facial &amp; Spa Suite</div>
+            </div>
+            <div class="gallery-item">
+              <img src="assets/gallery-3.jpg" alt="Client lounge corner" loading="lazy" />
+              <div class="gallery-caption">VIP Bridal &amp; Lounge Corner</div>
+            </div>
+            <div class="gallery-item">
+              <img src="assets/gallery-4.jpg" alt="Luxury salon care shelf" loading="lazy" />
+              <div class="gallery-caption">Curated Hair &amp; Skin Rituals</div>
+            </div>
+            <div class="gallery-item">
+              <img src="assets/about-interior.jpg" alt="Genie Salon reception area" loading="lazy" />
+              <div class="gallery-caption">Warm Reception &amp; Consultation</div>
+            </div>
+            <div class="gallery-item">
+              <img src="assets/svc-makeup.jpg" alt="Bridal makeup studio" loading="lazy" />
+              <div class="gallery-caption">Bridal &amp; Party Makeup Studio</div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="carousel-btn" id="galleryNext" aria-label="Next gallery image">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="gallery-dots" id="galleryDots" aria-label="Gallery slide indicators"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CLIENT REVIEWS ==================== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="reviews-header">
+        <div class="reviews-header-center">
+          <div class="eyebrow">Client Reviews</div>
+          <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+
+        <div class="rating-summary">
+          <div>
+            <span class="rating-stars" aria-label="5 stars">★★★★★</span>
+            <span class="rating-score">4.9 / 5</span>
+          </div>
+          <div class="rating-caption">Rated across 80+ local &amp; Google reviews</div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer">
+              <span class="reviewer-avatar">A</span>
+              <div>
+                <div class="reviewer-name">Ananya S.</div>
+                <div class="reviewer-stars">★★★★★</div>
+              </div>
+            </div>
+            <span class="quote-mark" aria-hidden="true">“</span>
+          </div>
+          <p class="review-text">
+            "Visited Genie Unisex Salon near SRS Mall for my sister's engagement makeup and hair styling. The staff is so polite, hygienic, and listened to every detail. Everyone loved the natural glow!"
+          </p>
+          <span class="review-service-tag">Bridal &amp; Party Makeup</span>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer">
+              <span class="reviewer-avatar">R</span>
+              <div>
+                <div class="reviewer-name">Rohan M.</div>
+                <div class="reviewer-stars">★★★★★</div>
+              </div>
+            </div>
+            <span class="quote-mark" aria-hidden="true">“</span>
+          </div>
+          <p class="review-text">
+            "My go-to unisex salon in Vipul Khand, Gomti Nagar! Super clean atmosphere, great haircut and beard styling, and open till 10 PM which is super convenient after office hours."
+          </p>
+          <span class="review-service-tag">Hair Cut &amp; Grooming</span>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer">
+              <span class="reviewer-avatar">P</span>
+              <div>
+                <div class="reviewer-name">Priya V.</div>
+                <div class="reviewer-stars">★★★★★</div>
+              </div>
+            </div>
+            <span class="quote-mark" aria-hidden="true">“</span>
+          </div>
+          <p class="review-text">
+            "Booked my keratin hair spa and cleanup via their WhatsApp booking in seconds. Reasonable pricing, authentic products, and the wellness facial left my skin feeling fresh for days."
+          </p>
+          <span class="review-service-tag">Hair Spa &amp; Facial Care</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPECIAL OFFER BANNER ==================== -->
+  <section class="offer-section" id="offers">
+    <div class="container">
+      <div class="offer-banner">
+        <div class="offer-visual">
+          <img src="assets/offer-giftbox.jpg" alt="Genie Unisex Salon Gift Certificates and Memberships" loading="lazy" />
+        </div>
+
+        <div class="offer-content">
+          <div class="eyebrow eyebrow--left">Special Offer</div>
+          <h2>Gift Certificates &amp; Memberships</h2>
+          <p>
+            Give the gift of luxury grooming &amp; radiance, or unlock exclusive seasonal bridal, couple, and monthly wellness privileges at Genie.
+          </p>
+          <button type="button" class="btn-gold" id="exploreOffersBtn">
+            Explore Offers
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <ul class="offer-checklist">
+          <li>
+            <span class="offer-check-icon" aria-hidden="true">✓</span>
+            Gift certificates for any service
+          </li>
+          <li>
+            <span class="offer-check-icon" aria-hidden="true">✓</span>
+            Bridal &amp; pre-grooming packages
+          </li>
+          <li>
+            <span class="offer-check-icon" aria-hidden="true">✓</span>
+            VIP WhatsApp member priority slots
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACTS & WHATSAPP AUTOMATION FORM ==================== -->
+  <section class="contact-section" id="contacts">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow eyebrow--left">Contacts</div>
+        <h2 class="section-title">Book Your Beauty Experience</h2>
+        <p class="contact-intro">
+          We are here to answer your questions, recommend the right hair or skin ritual, and confirm your slot instantly via WhatsApp automation.
+        </p>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <strong>5/3, Vipul Khand 4, Near SRS Mall</strong><br />
+              Gomti Nagar, Lucknow, Uttar Pradesh 226010
+              <small>Genie Unisex Salon (जीनी यूनिसेक्स सैलून)</small>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <a href="tel:+919598869886"><strong>+91 95988 69886</strong></a>
+              <small>Call or WhatsApp for Bridal &amp; Instant Bookings</small>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </span>
+            <div>
+              <strong>Mon – Sun: 10:00 AM – 10:00 PM</strong>
+              <small>Open all 7 days • Walk-ins &amp; Priority Slots</small>
+            </div>
+          </li>
+        </ul>
+
+        <div class="contact-actions-row">
+          <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x399be3d27d47b627:0x9241bd7af34cf770?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer" class="map-link-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Open in Google Maps
+          </a>
+
+          <a href="https://wa.me/919598869886?text=Namaste%20Genie%20Unisex%20Salon!%20I%20would%20like%20to%20know%20about%20your%20services%20and%20available%20appointment%20slots." target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp Genie Unisex Salon" title="WhatsApp">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.65 15l-1.38 5 5.14-1.35A10 10 0 1 0 12.03 2zm5.82 14.13c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+          </a>
+
+          <a href="tel:+919598869886" class="social-btn" aria-label="Call Genie Unisex Salon" title="Call +91 95988 69886">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Automated WhatsApp Booking Card -->
+      <div class="booking-card">
+        <div class="booking-card-head">
+          <h3>Request an Appointment</h3>
+          <span class="wa-auto-pill">
+            <span class="wa-pulse"></span>
+            WhatsApp Auto-Confirm
+          </span>
+        </div>
+
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="clientName">Your Name *</label>
+              <input type="text" id="clientName" class="form-input" placeholder="e.g. Aarav / Priya" required />
+            </div>
+
+            <div class="form-field">
+              <label for="clientPhone">WhatsApp / Phone *</label>
+              <input type="tel" id="clientPhone" class="form-input" placeholder="+91 98XXX XXXXX" required />
+            </div>
+
+            <div class="form-field form-full">
+              <label for="serviceSelect">Select a Service *</label>
+              <select id="serviceSelect" class="form-select" required>
+                <option value="">Select a Service *</option>
+                <option value="Facial & Skin Care">Facial &amp; Skin Care (Cleanups, Glow Facial, De-Tan)</option>
+                <option value="Hair Styling & Cuts">Hair Styling &amp; Cuts (Unisex Cut, Color, Keratin, Spa)</option>
+                <option value="Bridal & Party Makeup">Bridal &amp; Party Makeup (HD / Airbrush / Engagement)</option>
+                <option value="Manicure & Pedicure">Manicure &amp; Pedicure (Spa Mani-Pedi &amp; Gel Nails)</option>
+                <option value="Spa & Wellness Rituals">Spa &amp; Wellness Rituals (Body Spa &amp; Relaxation)</option>
+                <option value="Cosmetology & Grooming">Cosmetology &amp; Grooming (Waxing, Threading, Beard)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="preferredDate">Preferred Date *</label>
+              <input type="date" id="preferredDate" class="form-input" required />
+            </div>
+
+            <div class="form-field">
+              <label for="preferredTime">Preferred Time *</label>
+              <select id="preferredTime" class="form-select" required>
+                <option value="10:30 AM (Morning)">10:30 AM (Morning)</option>
+                <option value="12:30 PM (Midday)">12:30 PM (Midday)</option>
+                <option value="03:00 PM (Afternoon)">03:00 PM (Afternoon)</option>
+                <option value="05:30 PM (Evening)">05:30 PM (Evening)</option>
+                <option value="07:30 PM (Late Evening)">07:30 PM (Late Evening)</option>
+              </select>
+            </div>
+
+            <div class="form-field form-full">
+              <label for="clientPreference">Visitor Type / Special Note (Optional)</label>
+              <input type="text" id="clientPreference" class="form-input" placeholder="e.g. Women / Men / Bridal inquiry / Preferred stylist" />
+            </div>
+          </div>
+
+          <div class="form-error" id="formError" role="alert"></div>
+
+          <button type="submit" class="btn-plum booking-submit-btn">
+            Book an Appointment via WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+
+          <p class="booking-note">
+            Generates your instant booking ticket &amp; dispatches directly to Genie Unisex Salon WhatsApp (+91 95988 69886).
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand-logo">
+        <span class="brand-lotus" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4.5-2.5-7-6.2-7-10 2.5 0 4.8 1.2 6.2 3.2C11.8 10 12 6.5 12 3c0 3.5.2 7 .8 11.2C14.2 12.2 16.5 11 19 11c0 3.8-2.5 7.5-7 10z"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">GENIE</span>
+          <span class="brand-sub">Unisex Salon • Lucknow</span>
+        </span>
+      </a>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contacts">Contacts</a></li>
+      </ul>
+
+      <div class="footer-socials">
+        <a href="https://wa.me/919598869886" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.65 15l-1.38 5 5.14-1.35A10 10 0 1 0 12.03 2zm5.82 14.13c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        </a>
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x399be3d27d47b627:0x9241bd7af34cf770?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </a>
+        <a href="tel:+919598869886" aria-label="Phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP AUTOMATION CONCIERGE ==================== -->
+  <div class="wa-widget-root">
+    <div class="wa-chat-panel" id="waChatPanel" aria-live="polite">
+      <div class="wa-chat-header">
+        <div class="wa-chat-title">
+          <span class="wa-avatar" aria-hidden="true">G</span>
+          <div>
+            <h4>Genie WhatsApp Concierge</h4>
+            <span>Auto-Reply Active • Replies in mins</span>
+          </div>
+        </div>
+        <button type="button" class="wa-close-btn" id="waCloseBtn" aria-label="Close WhatsApp Assistant">✕</button>
+      </div>
+
+      <div class="wa-chat-body" id="waChatBody">
+        <div class="wa-msg wa-msg-bot">
+          Namaste! ✨ Welcome to <strong>Genie Unisex Salon (जीनी यूनिसेक्स सैलून)</strong>, Gomti Nagar.<br />
+          Choose a quick option below and I will prepare your instant WhatsApp message:
+        </div>
+        <div class="wa-chips" id="waQuickChips">
+          <button type="button" class="wa-chip" data-wa-intent="book">📅 Book Appointment</button>
+          <button type="button" class="wa-chip" data-wa-intent="bridal">👰 Bridal / Party Makeup</button>
+          <button type="button" class="wa-chip" data-wa-intent="hair">✂️ Hair &amp; Keratin Quote</button>
+          <button type="button" class="wa-chip" data-wa-intent="offers">🎁 Gift Cards &amp; Offers</button>
+          <button type="button" class="wa-chip" data-wa-intent="location">📍 Location &amp; Timings</button>
+        </div>
+      </div>
+
+      <div class="wa-chat-footer">
+        <div class="wa-custom-row">
+          <input type="text" id="waCustomInput" class="wa-custom-input" placeholder="Type your custom question..." />
+          <button type="button" id="waSendCustomBtn" class="btn-wa" style="padding: 9px 14px; font-size: 0.8rem;">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="wa-fab" id="waFabBtn" aria-label="Open WhatsApp Automation Concierge">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.65 15l-1.38 5 5.14-1.35A10 10 0 1 0 12.03 2zm5.82 14.13c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+      <span>WhatsApp Concierge</span>
+    </button>
+  </div>
+
+  <!-- ==================== REUSABLE MODAL ==================== -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Booking Details</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
